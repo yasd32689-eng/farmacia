@@ -1,0 +1,7 @@
+body { font-family: Arial; background:rgb(103, 139, 212); text-align:center; }
+.login, form { background:#90d5ea; width:300px; margin:auto; padding:20px; }
+input, select, button { width:95%; margin:5px; padding:8px; }
+table { width:80%; margin:auto; background:#52accf; }
+th, td { padding:10px; }
+nav a { margin:10px; text-decoration:none; }
+.imagenes img { width:120px; margin:15px; }

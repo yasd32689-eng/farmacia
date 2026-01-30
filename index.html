@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Farmacia Salud y Vida</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eaf2fb;
+}
+
+/* ===== MENÚ ===== */
+nav {
+    background: #0d47a1;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li {
+    position: relative;
+}
+
+nav ul li a {
+    display: block;
+    padding: 15px 20px;
+    color: white;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    background: #1565c0;
+}
+
+/* ===== SUBMENÚ ===== */
+nav ul li ul {
+    display: none;
+    position: absolute;
+    background: #1976d2;
+    top: 50px;
+    min-width: 200px;
+}
+
+nav ul li:hover ul {
+    display: block;
+}
+
+nav ul li ul li a {
+    padding: 12px;
+}
+
+/* ===== CONTENIDO ===== */
+header {
+    text-align: center;
+    padding: 30px;
+    background: white;
+}
+
+header h1 {
+    color: #0d47a1;
+}
+
+.contenedor {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 6px 12px rgba(13,71,161,0.2);
+    text-align: center;
+    padding: 15px;
+}
+
+.card img {
+    width: 100%;
+}
+
+.card h3 {
+    color: #0d47a1;
+}
+
+/* ===== PIE ===== */
+footer {
+    background: #0d47a1;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- ===== MENÚ ===== -->
+<nav>
+<ul>
+ <li><a href="medicamentos.php">Medicamentos</a></li>
+ <li><a href="clientes.php">Clientes</a></li>
+ <li><a href="empleados.php">Empleados</a></li>
+ <li><a href="proveedores.php">proveedores</a></li>
+ 
+ <li><a href="detalle_venta.php">detalle venta</a></li>
+</ul>
+</nav>
+
+<!-- ===== ENCABEZADO ===== -->
+<header>
+<h1>Farmacia Salud y Vida</h1>
+</header>
+
+<!-- ===== IMÁGENES ===== -->
+<div class="contenedor">
+
+<div class="card">
+<img src="imagenes/medicamentos.jpeg">
+<li><a href="medicamentos.php">Medicamentos</a></li>
+<p>Amplio surtido y calidad garantizada</p>
+</div>
+
+<div class="card">
+<img src="imagenes/clientes.jpeg">
+<li><a href="clientes.php">Clientes</a></li>
+<p>Personal que adquiere tus productos</p>
+</div>
+
+<div class="card">
+<img src="imagenes/proveedor.jpeg">
+<li><a href="proveedores.php">proveedor</a></li>
+<p>Persona encargada en repartir la mercancia</p>
+</div>
+
+<div class="card">
+<img src="imagenes/deventa.jpeg">
+<li><a href="detalle_venta.php">detalles de venta</a></li>
+<p>Totales de venta que hayas vendido</p>
+</div>
+
+
+
+<div class="card">
+<img src="imagenes/empleado.jpeg">
+<li><a href="empleados.php"> Empleados</a></li>
+<p>Personal capacitado para ayudarte </p>
+</div>
+
+</div>
+
+<!-- ===== PIE ===== -->
+<footer>
+<p>© 2026 Farmacia </p>
+</footer>
+
+</body>
+</html>
